@@ -2,6 +2,7 @@ import reactPlugin from "eslint-plugin-react";
 import hooksPlugin from "eslint-plugin-react-hooks";
 import tseslint from "typescript-eslint";
 
+import { fixupPluginRules } from "@eslint/compat";
 import js from "@eslint/js";
 import nextPlugin from "@next/eslint-plugin-next";
 
@@ -11,7 +12,7 @@ export default tseslint.config(
   {
     files: ["**/*.{js,mjs,cjs,ts,jsx,tsx}"],
     plugins: {
-      react: reactPlugin,
+      react: fixupPluginRules(reactPlugin),
       "react-hooks": hooksPlugin,
       "@next/next": nextPlugin,
     },
