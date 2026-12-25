@@ -13,8 +13,8 @@
     "test": "vitest run --coverage"
   },
   "dependencies": {
-    "@ai-sdk/google": "^4.0.146",
-    "@ai-sdk/react": "^4.0.211",
+    "@ai-sdk/google": "^4.0.148",
+    "@ai-sdk/react": "^4.0.213",
     "@amrabed/ui": "github:amrabed/ui#v0.2.1",
     "@heroicons/react": "^2.2.0",
     "@heroui/react": "^3.2.9",
@@ -25,7 +25,7 @@
     "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
-    "ai": "^7.1.15",
+    "ai": "^7.1.17",
     "firebase-admin": "^14.7.0",
     "framer-motion": "^15.0.3",
     "he": "^2.0.0",
@@ -66,7 +66,7 @@
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2"
   }
 }
